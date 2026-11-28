@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-11-28 16:53:39 HKT",
+ "updated_at": "2026-11-29 02:03:24 HKT",
  "forecast_model": {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "factors": {
    "momentum": {
     "label": "价格动量",
@@ -751,7 +751,7 @@
    "note": "实盘库中已减价盘占比 %"
   },
   "_meta": {
-   "updated": "2026-11-28",
+   "updated": "2026-11-29",
    "errors": []
   }
  },
@@ -769,7 +769,7 @@
    "bull": 1,
    "neutral": 2
   },
-  "window": "2026-10-29 – 2026-11-28",
+  "window": "2026-10-30 – 2026-11-29",
   "errors": [
    "Google News · 香港樓市: robots.txt 不允许或无法确认：https://news.google.com/rss/search?hl=zh-HK&gl=HK&ceid=HK:zh-Hant&q=%E9%A6%99%E6%B8%AF+%E6%A8%93%E5%",
    "Google News · 香港樓價: robots.txt 不允许或无法确认：https://news.google.com/rss/search?hl=zh-HK&gl=HK&ceid=HK:zh-Hant&q=%E9%A6%99%E6%B8%AF+%E6%A8%93%E5%",
@@ -781,8 +781,28 @@
    "Google News · 內地樓市/北水: robots.txt 不允许或无法确认：https://news.google.com/rss/search?hl=zh-HK&gl=HK&ceid=HK:zh-Hant&q=%E5%85%A7%E5%9C%B0+%E8%B2%B7%E5%"
   ],
   "fetched": 120,
-  "rejectedCount": 107,
+  "rejectedCount": 111,
   "rejectedSample": [
+   {
+    "title": "食環署嚴肅跟進人員涉嫌騙取暫離工作崗位批准的個案",
+    "feed": "政府新闻公报",
+    "reason": "标题含无关词「食環署」"
+   },
+   {
+    "title": "政務司司長出席香港海外學人聯合會20週年慶典晚會致辭（只有中文）（附圖／短片）",
+    "feed": "政府新闻公报",
+    "reason": "标题未出现楼市核心词"
+   },
+   {
+    "title": "勞工顧問委員會僱員代表選舉結果",
+    "feed": "政府新闻公报",
+    "reason": "标题含无关词「選舉」"
+   },
+   {
+    "title": "行政長官主持首日二○二六年度勳銜頒授典禮（附短片）",
+    "feed": "政府新闻公报",
+    "reason": "标题未出现楼市核心词"
+   },
    {
     "title": "切勿誤信虛假信息訛稱無需證明便可申請免試簽發香港駕照",
     "feed": "政府新闻公报",
@@ -835,26 +855,6 @@
    },
    {
     "title": "​康文署公布資訊保安事故",
-    "feed": "政府新闻公报",
-    "reason": "标题未出现楼市核心词"
-   },
-   {
-    "title": "反非法勞工行動拘三十七人（附圖）",
-    "feed": "政府新闻公报",
-    "reason": "标题未出现楼市核心词"
-   },
-   {
-    "title": "波蘭大波蘭省Kalisz區禽肉及禽類產品暫停進口",
-    "feed": "政府新闻公报",
-    "reason": "标题未出现楼市核心词"
-   },
-   {
-    "title": "懲教署與香港中文大學簽訂合作備忘錄同創社會價值（附圖）",
-    "feed": "政府新闻公报",
-    "reason": "标题未出现楼市核心词"
-   },
-   {
-    "title": "民航處處長連任國際民航組織亞太地區區域航空安全小組副主席（附圖）",
     "feed": "政府新闻公报",
     "reason": "标题未出现楼市核心词"
    }
@@ -955,7 +955,7 @@
     "label": "利率与按揭",
     "n": 7,
     "share": 35,
-    "index": -6.2,
+    "index": -6.3,
     "bull": 14,
     "bear": 43,
     "neutral": 43
@@ -965,7 +965,7 @@
     "label": "租金与收租",
     "n": 7,
     "share": 35,
-    "index": 23.1,
+    "index": 22.9,
     "bull": 43,
     "bear": 29,
     "neutral": 29
@@ -985,7 +985,7 @@
     "label": "新盘与供应",
     "n": 2,
     "share": 10,
-    "index": 42.1,
+    "index": 42.0,
     "bull": 50,
     "bear": 50,
     "neutral": 0
@@ -1032,7 +1032,7 @@
    },
    {
     "week": "2026-W45",
-    "index": 0.2,
+    "index": 0.1,
     "n": 7
    },
    {
@@ -1292,7 +1292,7 @@
    "⚠️ 样本少于 30 条，结论只作方向参考；可在 inbox/social 导入更多小红书 / Facebook 群组内容。"
   ],
   "llmSummary": null,
-  "window": "2026-10-29 – 2026-11-28",
+  "window": "2026-10-30 – 2026-11-29",
   "counts": {
    "宅谷 property.hk · 地产论坛": "20/33/120（30天内/楼市相关/全部）",
    "读取正文": "20/20",
@@ -4248,59 +4248,25 @@
    "hibor1m": 3.13214,
    "rvd": 319.0,
    "listings": 1661
+  },
+  {
+   "date": "2026-11-29",
+   "score3m": -0.101,
+   "score1y": -0.07,
+   "news": -0.3,
+   "social": 5.9,
+   "hibor1m": 3.13214,
+   "rvd": 319.0,
+   "listings": 1661
   }
  ],
  "pipeline_status": {
-  "run": "2026-11-28 16:53 HKT",
+  "run": "2026-11-29 02:03 HKT",
   "offline": false,
   "stages": {
-   "listings": {
-    "ok": true,
-    "secs": 450.6,
-    "count": 1661,
-    "fresh": 1213,
-    "okSources": [
-     "Centaline"
-    ],
-    "noDistrict": 48,
-    "page2": [
-     "已点击 .el-pagination >> li.number:text-is('2')（收到接口回应）",
-     "已点击 .el-pagination >> li.number:text-is('2')（收到接口回应）",
-     "已点击 .el-pagination >> li.number:text-is('2')（收到接口回应）",
-     "已点击 .el-pagination >> li.number:text-is('2')（收到接口回应）"
-    ]
-   },
-   "deals": {
-    "ok": true,
-    "secs": 0.0,
-    "scored": 1199,
-    "tiers": {
-     "S": 18,
-     "A": 56,
-     "B": 94
-    },
-    "engineDeals": 28
-   },
-   "newlaunch": {
-    "ok": true,
-    "secs": 46.5,
-    "projects": 15,
-    "srpe": 0,
-    "manual": 0,
-    "pdfCandidates": 0,
-    "srpeStatus": [
-     {
-      "target": "newly_upload_sales_brochure_price_list",
-      "checked": true,
-      "afterContinue": "https://www.srpe.gov.hk/opip/disclaimer_newly_upload_sales_brochure_price_list",
-      "directOpen": "https://www.srpe.gov.hk/opip/index",
-      "ok": true
-     }
-    ]
-   },
    "indicators": {
     "ok": true,
-    "secs": 7.6,
+    "secs": 6.8,
     "keys": [
      "hibor1m",
      "hiborON",
@@ -4316,16 +4282,16 @@
    },
    "news": {
     "ok": true,
-    "secs": 6.1,
+    "secs": 10.6,
     "fetched": 120,
     "kept": 4,
-    "rejected": 107,
+    "rejected": 111,
     "total": 4,
     "index": -0.3
    },
    "social": {
     "ok": true,
-    "secs": 59.1,
+    "secs": 58.5,
     "items": 20,
     "index": 5.9,
     "detailRead": "20/20",
@@ -70100,7 +70066,7 @@
  "forecast_horizons": [
   {
    "key": "3m",
-   "horizon": "未来 3 个月（基准 2026-11-28）",
+   "horizon": "未来 3 个月（基准 2026-11-29）",
    "theme": "模型判断：偏弱整固（综合分 -0.10）",
    "cclBase": "314.4（-1.4%） 至 321.0（+0.6%）",
    "cclBull": "324.3（+1.7%）",
@@ -70151,7 +70117,7 @@
   },
   {
    "key": "6m",
-   "horizon": "未来半年（基准 2026-11-28）",
+   "horizon": "未来半年（基准 2026-11-29）",
    "theme": "模型判断：偏弱整固（综合分 -0.10）",
    "cclBase": "311.0（-2.5%） 至 322.7（+1.2%）",
    "cclBull": "328.6（+3.0%）",
@@ -70202,7 +70168,7 @@
   },
   {
    "key": "1y",
-   "horizon": "未来 1 年（基准 2026-11-28）",
+   "horizon": "未来 1 年（基准 2026-11-29）",
    "theme": "模型判断：窄幅整固（综合分 -0.07）",
    "cclBase": "307.8（-3.5%） 至 325.8（+2.1%）",
    "cclBull": "334.8（+4.9%）",
