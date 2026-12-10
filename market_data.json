@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-09 20:36:32 HKT",
+ "updated_at": "2026-12-10 08:43:14 HKT",
  "forecast_model": {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "factors": {
    "momentum": {
     "label": "价格动量",
@@ -29,9 +29,15 @@
    },
    "news": {
     "label": "新闻情绪",
-    "value": 0.0,
-    "detail": "新闻情绪指数 +0（4 条）",
-    "quality": 0.2
+    "value": -0.297,
+    "detail": "新闻情绪指数 -12（3 条）",
+    "quality": 0.15
+   },
+   "social": {
+    "label": "网民情绪",
+    "value": -0.235,
+    "detail": "网民情绪指数 -9（18 条）",
+    "quality": 0.3
    }
   },
   "coverageNote": "因子覆盖率 = 有数据的因子权重之和；覆盖率越低，区间越宽。这是规则透明的打分模型，未经历史回测，仅作方向参考，不构成投资建议。"
@@ -745,23 +751,23 @@
    "note": "实盘库中已减价盘占比 %"
   },
   "_meta": {
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "errors": []
   }
  },
  "news_meta": {
-  "index": 0.0,
-  "n": 4,
+  "index": -11.9,
+  "n": 3,
   "byCategory": {
    "施政与房屋政策": 1,
    "二手成交与楼价": 1,
-   "香港经济与就业": 1,
    "土地供应与新盘": 1
   },
   "byStance": {
-   "neutral": 4
+   "neutral": 2,
+   "bear": 1
   },
-  "window": "2026-11-09 – 2026-12-09",
+  "window": "2026-11-10 – 2026-12-10",
   "errors": [
    "Google News · 香港樓市: robots.txt 不允许或无法确认：https://news.google.com/rss/search?hl=zh-HK&gl=HK&ceid=HK:zh-Hant&q=%E9%A6%99%E6%B8%AF+%E6%A8%93%E5%",
    "Google News · 香港樓價: robots.txt 不允许或无法确认：https://news.google.com/rss/search?hl=zh-HK&gl=HK&ceid=HK:zh-Hant&q=%E9%A6%99%E6%B8%AF+%E6%A8%93%E5%",
@@ -773,8 +779,18 @@
    "Google News · 內地樓市/北水: robots.txt 不允许或无法确认：https://news.google.com/rss/search?hl=zh-HK&gl=HK&ceid=HK:zh-Hant&q=%E5%85%A7%E5%9C%B0+%E8%B2%B7%E5%"
   ],
   "fetched": 120,
-  "rejectedCount": 113,
+  "rejectedCount": 114,
   "rejectedSample": [
+   {
+    "title": "調整基本利率",
+    "feed": "政府新闻公报",
+    "reason": "标题未出现楼市核心词"
+   },
+   {
+    "title": "香港海關檢獲懷疑受管制屬瀕危物種的活龜（附圖）",
+    "feed": "政府新闻公报",
+    "reason": "标题未出现楼市核心词"
+   },
    {
     "title": "火鍋食物專題調查結果滿意（附圖）",
     "feed": "政府新闻公报",
@@ -839,16 +855,6 @@
     "title": "香港中醫醫院投入服務一周年　開展24小時住院服務（附圖）",
     "feed": "政府新闻公报",
     "reason": "标题未出现楼市核心词"
-   },
-   {
-    "title": "​立法會：財經事務及庫務局局長動議三讀《2026年稅務（修訂）（關於基金、家族投資控權工具及附帶權益的優惠稅制）條例草案》發言全文（只有中文）",
-    "feed": "政府新闻公报",
-    "reason": "标题未出现楼市核心词"
-   },
-   {
-    "title": "立法會：財經事務及庫務局局長就《2026年稅務（修訂）（關於基金、家族投資控權工具及附帶權益的優惠稅制）條例草案》動議修正案發言全文（只有中文）",
-    "feed": "政府新闻公报",
-    "reason": "标题未出现楼市核心词"
    }
   ],
   "method": "收录条件：标题含楼市核心词，或标题含利率/经济词且摘要含楼市词；含无关词（蚊、火警、天气等）剔除。分类与情绪均为关键词规则，只读标题与 RSS 摘要，不读全文。",
@@ -892,17 +898,413 @@
   ]
  },
  "sentiment_summary": {
-  "index": null,
-  "n": 0,
+  "index": -9.4,
+  "n": 18,
+  "dist": {
+   "bull": 17,
+   "bear": 44,
+   "neutral": 39
+  },
+  "sources": [
+   {
+    "platform": "PropertyHK",
+    "label": "宅谷地产论坛（多为专栏文章）",
+    "n": 18,
+    "index": -9.4,
+    "bull": 17,
+    "bear": 44,
+    "neutral": 39,
+    "readBody": 18
+   }
+  ],
+  "topics": [
+   {
+    "key": "price",
+    "label": "楼价走势",
+    "n": 16,
+    "share": 89,
+    "index": -6.3,
+    "bull": 19,
+    "bear": 38,
+    "neutral": 44
+   },
+   {
+    "key": "rates",
+    "label": "利率与按揭",
+    "n": 10,
+    "share": 56,
+    "index": -18.3,
+    "bull": 10,
+    "bear": 60,
+    "neutral": 30
+   },
+   {
+    "key": "economy",
+    "label": "经济与就业",
+    "n": 10,
+    "share": 56,
+    "index": -16.7,
+    "bull": 20,
+    "bear": 60,
+    "neutral": 20
+   },
+   {
+    "key": "rent",
+    "label": "租金与收租",
+    "n": 8,
+    "share": 44,
+    "index": 5.9,
+    "bull": 25,
+    "bear": 38,
+    "neutral": 38
+   },
+   {
+    "key": "supply",
+    "label": "新盘与供应",
+    "n": 6,
+    "share": 33,
+    "index": -9.9,
+    "bull": 17,
+    "bear": 67,
+    "neutral": 17
+   },
+   {
+    "key": "mainland",
+    "label": "内地买家与人才",
+    "n": 6,
+    "share": 33,
+    "index": -4.0,
+    "bull": 17,
+    "bear": 33,
+    "neutral": 50
+   },
+   {
+    "key": "policy",
+    "label": "政策与施政",
+    "n": 5,
+    "share": 28,
+    "index": -22.7,
+    "bull": 0,
+    "bear": 40,
+    "neutral": 60
+   },
+   {
+    "key": "firstbuyer",
+    "label": "上车与首置",
+    "n": 3,
+    "share": 17,
+    "index": -11.5,
+    "bull": 33,
+    "bear": 67,
+    "neutral": 0
+   },
+   {
+    "key": "distress",
+    "label": "负资产与银主",
+    "n": 2,
+    "share": 11,
+    "index": 6.8,
+    "bull": 0,
+    "bear": 0,
+    "neutral": 100
+   },
+   {
+    "key": "quality",
+    "label": "楼宇质量",
+    "n": 2,
+    "share": 11,
+    "index": 24.3,
+    "bull": 50,
+    "bear": 50,
+    "neutral": 0
+   }
+  ],
+  "depth": {
+   "已读正文": 18
+  },
+  "trend": [
+   {
+    "week": "2026-W46",
+    "index": -16.2,
+    "n": 3
+   },
+   {
+    "week": "2026-W47",
+    "index": 16.2,
+    "n": 7
+   },
+   {
+    "week": "2026-W49",
+    "index": -50.9,
+    "n": 4
+   },
+   {
+    "week": "2026-W50",
+    "index": -14.7,
+    "n": 4
+   }
+  ],
+  "topTerms": [
+   [
+    "樓價下跌",
+    6
+   ],
+   [
+    "蝕錢",
+    4
+   ],
+   [
+    "升值",
+    3
+   ],
+   [
+    "入市",
+    3
+   ],
+   [
+    "減價",
+    2
+   ],
+   [
+    "觀望",
+    2
+   ],
+   [
+    "加息",
+    2
+   ],
+   [
+    "趁低吸納",
+    2
+   ],
+   [
+    "正現金流",
+    2
+   ],
+   [
+    "銀主盤",
+    2
+   ],
+   [
+    "回穩",
+    1
+   ],
+   [
+    "樓價上升",
+    1
+   ],
+   [
+    "貨尾",
+    1
+   ],
+   [
+    "低息",
+    1
+   ],
+   [
+    "樓價升",
+    1
+   ],
+   [
+    "蝕錢(否定)",
+    1
+   ],
+   [
+    "rate hike",
+    1
+   ],
+   [
+    "租金下跌",
+    1
+   ],
+   [
+    "下調",
+    1
+   ],
+   [
+    "高息",
+    1
+   ]
+  ],
+  "representative": {
+   "bull": [
+    {
+     "platform": "PropertyHK",
+     "channel": "宅谷 property.hk · 地产论坛",
+     "title": "經濟形勢良好 樓市K型發展",
+     "text": "香港經濟形勢良好，預測全年GDP錄得4.8%增長，股樓市場前景樂觀。雖然樓市整體向好，然而不同板塊也有不同的發展。人們對於樓市走勢的理解，都在V型反彈、L型打底、U型回升等字眼上，近期多了一個新名詞，叫「K型」發展。何謂K型發展？顧名思義…",
+     "date": "2026-11-16",
+     "replies": 8,
+     "url": "https://www.property.hk/forum_content.php?id=151886",
+     "stance": "bull",
+     "score": 1.0,
+     "hits": [
+      "止跌回升",
+      "供平過租",
+      "創新高",
+      "售罄",
+      "入市"
+     ],
+     "depth": "已读正文"
+    },
+    {
+     "platform": "PropertyHK",
+     "channel": "宅谷 property.hk · 地产论坛",
+     "title": "新CEO賣蝕錢物業一定要簽對賭合約",
+     "text": "有老友話自己公司的物業投資部門，揸fit的CEO做得唔好，所買入的物業有不少要蝕錢，他打算炒了那個CEO，請一個新的揸fit人，新人沒有壓力，應該可以做得好啲。 我話千祈唔好，請一個新的揸fit人，當他進入公司之後，就會盡快賣走那些蝕本物…",
+     "date": "2026-11-16",
+     "replies": 0,
+     "url": "https://www.property.hk/forum_content.php?id=151890",
+     "stance": "bull",
+     "score": 0.333,
+     "hits": [
+      "樓價回升",
+      "升值",
+      "蝕錢"
+     ],
+     "depth": "已读正文"
+    },
+    {
+     "platform": "PropertyHK",
+     "channel": "宅谷 property.hk · 地产论坛",
+     "title": "做實業賺到錢都是買物業",
+     "text": "今晚與一班朋友食飯，有做基金的朋友話，見過不少做實業的廠家，賺到錢之後都用嚟買物業，借好少錢甚至唔借錢，所以，即使樓價下跌對他們的影響不大，甚至會趁低吸納，好似建滔近日用27億買入觀塘一幢商廈，李錦記亦買了 唔少，最著名應該是中環無限極廣…",
+     "date": "2026-11-15",
+     "replies": 1,
+     "url": "https://www.property.hk/forum_content.php?id=151874",
+     "stance": "bull",
+     "score": 0.333,
+     "hits": [
+      "趁低吸納",
+      "升值",
+      "樓價下跌"
+     ],
+     "depth": "已读正文"
+    }
+   ],
+   "bear": [
+    {
+     "platform": "PropertyHK",
+     "channel": "宅谷 property.hk · 地产论坛",
+     "title": "茶餐廳手記（#1142）要繁榮，香港人一定要放棄部份物業",
+     "text": "今日早上去到茶餐廳，有客人話近日有不少外地，包括內地以及新馬老友，趁樓價下跌，在香港買了樓，並且表示，在香港有樓，以後就要多啲嚟香港，子女甚至要嚟香港讀書，多了人來港居住，對香港經濟環境一定有幫助，如此來看，樓價下跌並非壞事。 老闆話，香…",
+     "date": "2026-11-11",
+     "replies": 0,
+     "url": "https://www.property.hk/forum_content.php?id=151762",
+     "stance": "bear",
+     "score": -0.792,
+     "hits": [
+      "樓價下跌",
+      "蝕錢"
+     ],
+     "depth": "已读正文"
+    },
+    {
+     "platform": "PropertyHK",
+     "channel": "宅谷 property.hk · 地产论坛",
+     "title": "茶餐廳手記（#1147）點解美債息居高不下",
+     "text": "今日早上去到茶餐廳，有客人話，道指連續大跌幾日，已經跌破50000點，是否與有美聯儲局委員話，明年會連續加息幾次，理論上美聯儲局主席沃什是特朗普推薦，特朗普話美息太高，1%就合理，與此同時，兩間大行對加息有不同取態，高盛話加，大摩話唔加，…",
+     "date": "2026-11-22",
+     "replies": 0,
+     "url": "https://www.property.hk/forum_content.php?id=152060",
+     "stance": "bear",
+     "score": -0.333,
+     "hits": [
+      "減息",
+      "跌破",
+      "加息"
+     ],
+     "depth": "已读正文"
+    },
+    {
+     "platform": "PropertyHK",
+     "channel": "宅谷 property.hk · 地产论坛",
+     "title": "住宅租金持續上升 為何核心甲廈也大漲？",
+     "text": "本港經濟勢頭良好，擁有國際金融中心地位和世界安全城市，不僅成為全球最大的資產管理中心，更不斷吸引國際知名企業進駐。今年10月份香港私人住宅售價指數按月下跌約0.59%，而租金卻持續上升，住宅租金按月錄得上升約0.47%。為什麼香港樓市出現…",
+     "date": "2026-11-30",
+     "replies": 9,
+     "url": "https://www.property.hk/forum_content.php?id=152274",
+     "stance": "bear",
+     "score": -0.6,
+     "hits": [
+      "入市",
+      "下調",
+      "減價",
+      "觀望",
+      "高息"
+     ],
+     "depth": "已读正文"
+    },
+    {
+     "platform": "PropertyHK",
+     "channel": "宅谷 property.hk · 地产论坛",
+     "title": "茶餐廳手記（#1151）巴菲特留給物業投資者的至理名言",
+     "text": "今日早上去到茶餐廳，大家都講緊巴菲特過身的事，有客人話唔明白，巴菲特每日飲五罐可樂，都可以活到96歲，有不少營養師話，如果要長壽，首先唔好飲汽水，巴菲特是否打了他們的臉。 老闆話，咁又唔係，巴菲特可能想表達，年紀大了，最好唔好改變生活習慣…",
+     "date": "2026-12-05",
+     "replies": 0,
+     "url": "https://www.property.hk/forum_content.php?id=152402",
+     "stance": "bear",
+     "score": -0.333,
+     "hits": [
+      "正現金流",
+      "租金下跌",
+      "蝕錢"
+     ],
+     "depth": "已读正文"
+    },
+    {
+     "platform": "PropertyHK",
+     "channel": "宅谷 property.hk · 地产论坛",
+     "title": "一手大跌樓價下跌壓力大增",
+     "text": "最近股市波動，加上巿場預測美國本月加息機會高，故樓市的交投氣氛也受到影響，其中11月份簽約成交的一手盤，由10月份的1770宗，大幅減少至11月份的1000宗，大幅減少43%，一手成交大幅減少，嚴重削減代理大行的佣金收入。 最近半年十大屋…",
+     "date": "2026-12-05",
+     "replies": 5,
+     "url": "https://www.property.hk/forum_content.php?id=152404",
+     "stance": "bear",
+     "score": -0.6,
+     "hits": [
+      "回穩",
+      "樓價下跌",
+      "減價",
+      "觀望",
+      "加息"
+     ],
+     "depth": "已读正文"
+    },
+    {
+     "platform": "PropertyHK",
+     "channel": "宅谷 property.hk · 地产论坛",
+     "title": "風水佬唔敢講十年後樓價",
+     "text": "今日早上要返大學，有大製作，要做足一日，所以，早上早點落會所杯咖啡，聽到有住客話，發出虛幣加密系統被解破的人發表聲明，他只是聽返嚟，未必是事實，聲明出了之後，比特幣亦從低位回升，其實，根本不用發表聲明，事實一定是事實，只是未發生的事實。 …",
+     "date": "2026-12-07",
+     "replies": 1,
+     "url": "https://www.property.hk/forum_content.php?id=152444",
+     "stance": "bear",
+     "score": -0.5,
+     "hits": [
+      "樓價下跌"
+     ],
+     "depth": "已读正文"
+    }
+   ]
+  },
+  "insights": [
+   "整体网民情绪指数 -9（中性偏淡），基于近 30 天 18 条帖文/评论；其中 18 条读了正文或评论，0 条只有标题（权重减半）。",
+   "宅谷地产论坛的帖子多为地产专栏作者文章，反映的是评论员观点，不完全等于一般买家/租客的感受。",
+   "讨论最多的是「楼价走势」（占 89%）；最悲观的话题是「政策与施政」（-23，看淡占 40%），最乐观的是「租金与收租」（+6）。",
+   "网民与媒体情绪大致同步（网民 -9 vs 新闻 -12）。",
+   "官方售价指数按年 +8.2%，但网民仍偏淡：价格回升未转化为大众信心。",
+   "⚠️ 样本少于 30 条，结论只作方向参考；可在 inbox/social 导入更多小红书 / Facebook 群组内容。"
+  ],
   "llmSummary": null,
-  "window": "2026-11-09 – 2026-12-09",
+  "window": "2026-11-10 – 2026-12-10",
   "counts": {
-   "读取正文": "0/0",
+   "宅谷 property.hk · 地产论坛": "18/33/120（30天内/楼市相关/全部）",
+   "读取正文": "18/18",
    "手动导入": 0,
    "人工整理样本": 15
   },
   "errors": [
-   "宅谷 property.hk · 地产论坛: robots.txt 不允许或无法确认：https://www.property.hk/forum.php（robots.txt 无法连接（<urlopen error _ssl.c:994: The handshake operation timed out），暂时视为不允许）",
    "亲子王国 · 楼市动向: https://www.baby-kingdom.com/forum.php?mod=forumdisplay&fid=164: HTTP Error 403: Forbidden",
    "YouTube: 未设置 YT_API_KEY，跳过（可选功能）"
   ],
@@ -3968,59 +4370,25 @@
    "hibor1m": 3.59571,
    "rvd": 319.0,
    "listings": 1692
+  },
+  {
+   "date": "2026-12-10",
+   "score3m": -0.212,
+   "score1y": -0.198,
+   "news": -11.9,
+   "social": -9.4,
+   "hibor1m": 3.59571,
+   "rvd": 319.0,
+   "listings": 1692
   }
  ],
  "pipeline_status": {
-  "run": "2026-12-09 20:36 HKT",
+  "run": "2026-12-10 08:43 HKT",
   "offline": false,
   "stages": {
-   "listings": {
-    "ok": true,
-    "secs": 497.7,
-    "count": 1692,
-    "fresh": 1219,
-    "okSources": [
-     "Centaline"
-    ],
-    "noDistrict": 61,
-    "page2": [
-     "已点击 .el-pagination >> li.number:text-is('2')（收到接口回应）",
-     "已点击 .el-pagination >> li.number:text-is('2')（收到接口回应）",
-     "已点击 .el-pagination >> li.number:text-is('2')（收到接口回应）",
-     "已点击 .el-pagination >> li.number:text-is('2')（收到接口回应）"
-    ]
-   },
-   "deals": {
-    "ok": true,
-    "secs": 0.0,
-    "scored": 1200,
-    "tiers": {
-     "S": 19,
-     "A": 54,
-     "B": 96
-    },
-    "engineDeals": 28
-   },
-   "newlaunch": {
-    "ok": true,
-    "secs": 47.7,
-    "projects": 15,
-    "srpe": 0,
-    "manual": 0,
-    "pdfCandidates": 0,
-    "srpeStatus": [
-     {
-      "target": "newly_upload_sales_brochure_price_list",
-      "checked": true,
-      "afterContinue": "https://www.srpe.gov.hk/opip/disclaimer_newly_upload_sales_brochure_price_list",
-      "directOpen": "https://www.srpe.gov.hk/opip/index",
-      "ok": true
-     }
-    ]
-   },
    "indicators": {
     "ok": true,
-    "secs": 4.9,
+    "secs": 5.1,
     "keys": [
      "hibor1m",
      "hiborON",
@@ -4036,21 +4404,20 @@
    },
    "news": {
     "ok": true,
-    "secs": 10.8,
+    "secs": 6.8,
     "fetched": 120,
-    "kept": 4,
-    "rejected": 113,
-    "total": 4,
-    "index": 0.0
+    "kept": 3,
+    "rejected": 114,
+    "total": 3,
+    "index": -11.9
    },
    "social": {
     "ok": true,
-    "secs": 26.8,
-    "items": 0,
-    "index": null,
-    "detailRead": "0/0",
+    "secs": 52.5,
+    "items": 18,
+    "index": -9.4,
+    "detailRead": "18/18",
     "errors": [
-     "宅谷 property.hk · 地产论坛: robots.txt 不允许或无法确认：https://www.property.hk/forum.php（robots.txt 无法连接（<urlopen error _ssl.c:994: The handshake operation timed out），暂时视为不允许）",
      "亲子王国 · 楼市动向: https://www.baby-kingdom.com/forum.php?mod=forumdisplay&fid=164: HTTP Error 403: Forbidden",
      "YouTube: 未设置 YT_API_KEY，跳过（可选功能）"
     ]
@@ -4059,16 +4426,17 @@
     "ok": true,
     "secs": 0.0,
     "scores": {
-     "3m": -0.196,
-     "6m": -0.212,
-     "1y": -0.191
+     "3m": -0.212,
+     "6m": -0.224,
+     "1y": -0.198
     },
     "factors": [
      "momentum",
      "rates",
      "carry",
      "supply",
-     "news"
+     "news",
+     "social"
     ]
    }
   }
@@ -70951,45 +71319,24 @@
   },
   {
    "date": "2026-12-09",
-   "title": "港股收市跌109點　地產股沽壓大",
+   "title": "戴德梁行料明年本港樓價上升5%以內",
    "source": "RTHK 财经",
-   "summary": "港股下跌，恒生指數曾跌近260點，收市報22443點，跌109點，跌幅0.49%，主板成交約1561億元。 科技指數跌逾0.7%，報3523點。 地產股沽壓較大，地產分類指數跌近3%。內房股普遍下跌，華潤置地計劃折讓逾25%供股集資，股價…",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1880893-20261209.htm",
+   "summary": "物業顧問戴德梁行表示，第4季本港樓市氣氛放緩，10月私人住宅售價指數按月回落0.6%，但1至10月累計仍升約6.5%；代表細價樓的沙田第一城及中價市場的太古城，第4季樓價分別按季下調3.4%及2.4%；豪宅市場則相對平穩；展望明年樓市相對…",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1880930-20261209.htm",
    "feed": "RTHK 财经",
    "origin": "rss",
    "category": "hk_market",
    "categoryLabel": "二手成交与楼价",
-   "impact": "neutral",
-   "impactLabel": "中性 / 观望",
-   "sentiment": 0.0,
+   "impact": "bear",
+   "impactLabel": "偏淡 / 看跌",
+   "sentiment": -0.333,
    "topics": [
+    "rates",
     "price"
    ],
-   "relevance": 2.5,
-   "relevanceReason": "标题含楼市词：地產",
-   "macroLinkage": "【规则研判 · 仅基于标题与摘要关键词】分类依据：成交、指數 → 二手成交与楼价；情绪：未命中情绪词，判为中性；一般关系：反映即时成交与价格动量，是 3 个月走势最直接的信号。"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "內地股市低收　創指跌逾1%",
-   "source": "RTHK 财经",
-   "summary": "內地股市收市前跌幅收窄。農業、零售及地產等股份下跌；量子科技概念、旅遊及酒店股則造好。 上證綜合指數收市報3635點，跌4點，跌幅0.12%。 深證成分指數報10667點，跌100點，跌幅0.94%。 創業板指數報2304點，跌31點，跌…",
-   "url": "https://news.rthk.hk/rthk/ch/component/k2/1880885-20261209.htm",
-   "feed": "RTHK 财经",
-   "origin": "rss",
-   "category": "hk_economy",
-   "categoryLabel": "香港经济与就业",
-   "impact": "neutral",
-   "impactLabel": "中性 / 观望",
-   "sentiment": 0.0,
-   "topics": [
-    "price",
-    "mainland",
-    "economy"
-   ],
-   "relevance": 1.5,
-   "relevanceReason": "标题含宏观词「股市」且摘要含楼市词「地產」",
-   "macroLinkage": "【规则研判 · 仅基于标题与摘要关键词】分类依据：股市 → 香港经济与就业；情绪：未命中情绪词，判为中性；一般关系：就业与收入决定供款能力，是 1 年期楼价的底层基本面。"
+   "relevance": 4.0,
+   "relevanceReason": "标题含楼市词：樓價",
+   "macroLinkage": "【规则研判 · 仅基于标题与摘要关键词】分类依据：樓價 → 二手成交与楼价；情绪命中：＋樓價上升、－下調、－加息；一般关系：反映即时成交与价格动量，是 3 个月走势最直接的信号。"
   },
   {
    "date": "2026-12-08",
@@ -71016,30 +71363,30 @@
  "forecast_horizons": [
   {
    "key": "3m",
-   "horizon": "未来 3 个月（基准 2026-12-09）",
-   "theme": "模型判断：偏弱整固（综合分 -0.20）",
-   "cclBase": "313.0（-1.9%） 至 319.9（+0.3%）",
-   "cclBull": "323.4（+1.4%）",
-   "cclBear": "309.6（-2.9%）",
+   "horizon": "未来 3 个月（基准 2026-12-10）",
+   "theme": "模型判断：偏弱整固（综合分 -0.21）",
+   "cclBase": "312.9（-1.9%） 至 319.6（+0.2%）",
+   "cclBull": "323.0（+1.3%）",
+   "cclBear": "309.6（-3.0%）",
    "rentForecast": "-0.0% 至 +1.4%",
-   "keyDrivers": "▼ 利率：1M HIBOR 3.60%（30 天 +1.00）（贡献 -0.19）；▲ 供平过租：实盘回报中位数 3.65% vs 按揭 3.25%（1200 盘）（贡献 +0.05）；▼ 供应/减价压力：减价盘占比 18.7%（1200 盘）（贡献 -0.03）；▼ 价格动量：差估署售价指数 3 个月 -0.3%（2026-10）（贡献 -0.03）",
+   "keyDrivers": "▼ 利率：1M HIBOR 3.60%（30 天 +1.00）（贡献 -0.18）；▲ 供平过租：实盘回报中位数 3.65% vs 按揭 3.25%（1200 盘）（贡献 +0.05）；▼ 供应/减价压力：减价盘占比 18.7%（1200 盘）（贡献 -0.03）；▼ 价格动量：差估署售价指数 3 个月 -0.3%（2026-10）（贡献 -0.03）",
    "actionStrategy": "【未来 3 个月操作建议】下行风险：观望为主，若入市只考虑银主/急让盘并预留 10% 以上估价缓冲。（当前实盘库 S 级 19 盘、A 级 54 盘）",
-   "probUp": 41,
-   "score": -0.196,
-   "coverage": 0.74,
+   "probUp": 40,
+   "score": -0.212,
+   "coverage": 0.76,
    "baseLabel": "差估署售价指数（2026-10 = 319.0）",
    "contrib": [
     {
      "factor": "利率",
-     "value": -0.189
+     "value": -0.184
     },
     {
      "factor": "供平过租",
-     "value": 0.054
+     "value": 0.053
     },
     {
      "factor": "供应/减价压力",
-     "value": -0.033
+     "value": -0.032
     },
     {
      "factor": "价格动量",
@@ -71047,7 +71394,11 @@
     },
     {
      "factor": "新闻情绪",
-     "value": 0.0
+     "value": -0.012
+    },
+    {
+     "factor": "网民情绪",
+     "value": -0.009
     }
    ],
    "analystView": {
@@ -71063,38 +71414,42 @@
   },
   {
    "key": "6m",
-   "horizon": "未来半年（基准 2026-12-09）",
-   "theme": "模型判断：偏弱整固（综合分 -0.21）",
-   "cclBase": "308.1（-3.4%） 至 320.4（+0.4%）",
-   "cclBull": "326.5（+2.4%）",
-   "cclBear": "302.0（-5.3%）",
-   "rentForecast": "+0.1% 至 +2.7%",
-   "keyDrivers": "▼ 利率：1M HIBOR 3.60%（30 天 +1.00）（贡献 -0.22）；▲ 供平过租：实盘回报中位数 3.65% vs 按揭 3.25%（1200 盘）（贡献 +0.08）；▼ 供应/减价压力：减价盘占比 18.7%（1200 盘）（贡献 -0.05）；▼ 价格动量：差估署售价指数 3 个月 -0.3%（2026-10）（贡献 -0.02）",
+   "horizon": "未来半年（基准 2026-12-10）",
+   "theme": "模型判断：偏弱整固（综合分 -0.22）",
+   "cclBase": "308.0（-3.4%） 至 320.0（+0.3%）",
+   "cclBull": "325.9（+2.2%）",
+   "cclBear": "302.1（-5.3%）",
+   "rentForecast": "+0.1% 至 +2.6%",
+   "keyDrivers": "▼ 利率：1M HIBOR 3.60%（30 天 +1.00）（贡献 -0.22）；▲ 供平过租：实盘回报中位数 3.65% vs 按揭 3.25%（1200 盘）（贡献 +0.07）；▼ 供应/减价压力：减价盘占比 18.7%（1200 盘）（贡献 -0.05）；▼ 价格动量：差估署售价指数 3 个月 -0.3%（2026-10）（贡献 -0.02）",
    "actionStrategy": "【未来半年操作建议】下行风险：观望为主，若入市只考虑银主/急让盘并预留 10% 以上估价缓冲。（当前实盘库 S 级 19 盘、A 级 54 盘）",
    "probUp": 40,
-   "score": -0.212,
-   "coverage": 0.78,
+   "score": -0.224,
+   "coverage": 0.8,
    "baseLabel": "差估署售价指数（2026-10 = 319.0）",
    "contrib": [
     {
      "factor": "利率",
-     "value": -0.224
+     "value": -0.218
     },
     {
      "factor": "供平过租",
-     "value": 0.077
+     "value": 0.075
     },
     {
      "factor": "供应/减价压力",
-     "value": -0.047
+     "value": -0.046
     },
     {
      "factor": "价格动量",
-     "value": -0.018
+     "value": -0.017
+    },
+    {
+     "factor": "网民情绪",
+     "value": -0.009
     },
     {
      "factor": "新闻情绪",
-     "value": 0.0
+     "value": -0.008
     }
    ],
    "analystView": {
@@ -71110,30 +71465,30 @@
   },
   {
    "key": "1y",
-   "horizon": "未来 1 年（基准 2026-12-09）",
-   "theme": "模型判断：偏弱整固（综合分 -0.19）",
-   "cclBase": "303.8（-4.8%） 至 322.1（+1.0%）",
-   "cclBull": "331.3（+3.8%）",
+   "horizon": "未来 1 年（基准 2026-12-10）",
+   "theme": "模型判断：偏弱整固（综合分 -0.20）",
+   "cclBase": "303.6（-4.8%） 至 321.8（+0.9%）",
+   "cclBull": "330.8（+3.7%）",
    "cclBear": "294.6（-7.7%）",
    "rentForecast": "+1.3% 至 +5.1%",
    "keyDrivers": "▼ 利率：1M HIBOR 3.60%（30 天 +1.00）（贡献 -0.24）；▲ 供平过租：实盘回报中位数 3.65% vs 按揭 3.25%（1200 盘）（贡献 +0.11）；▼ 供应/减价压力：减价盘占比 18.7%（1200 盘）（贡献 -0.06）；▼ 价格动量：差估署售价指数 3 个月 -0.3%（2026-10）（贡献 -0.01）",
    "actionStrategy": "【未来 1 年操作建议】下行风险：观望为主，若入市只考虑银主/急让盘并预留 10% 以上估价缓冲。（当前实盘库 S 级 19 盘、A 级 54 盘）",
-   "probUp": 42,
-   "score": -0.191,
-   "coverage": 0.87,
+   "probUp": 41,
+   "score": -0.198,
+   "coverage": 0.88,
    "baseLabel": "差估署售价指数（2026-10 = 319.0）",
    "contrib": [
     {
      "factor": "利率",
-     "value": -0.241
+     "value": -0.238
     },
     {
      "factor": "供平过租",
-     "value": 0.115
+     "value": 0.114
     },
     {
      "factor": "供应/减价压力",
-     "value": -0.057
+     "value": -0.056
     },
     {
      "factor": "价格动量",
@@ -71141,7 +71496,11 @@
     },
     {
      "factor": "新闻情绪",
-     "value": 0.0
+     "value": -0.005
+    },
+    {
+     "factor": "网民情绪",
+     "value": -0.004
     }
    ],
    "analystView": {
@@ -71339,6 +71698,470 @@
   }
  ],
  "deep_sentiment_threads": [
+  {
+   "id": "AUTO-905e0328e8",
+   "origin": "auto",
+   "source": "PropertyHK",
+   "depth": "已读正文",
+   "channel": "宅谷地产论坛（多为专栏文章） · 1 回复 · 发帖 2026-11-21 · 已读正文",
+   "date": "2026-11-21",
+   "stance": "neutral",
+   "stanceBadge": "中性 / 观望（+0.00）",
+   "title": "現在可以唔買樓，但唔應該賣",
+   "url": "https://www.property.hk/forum_content.php?id=152048",
+   "topicTags": [
+    "楼价走势"
+   ],
+   "comments": [
+    {
+     "author": "正文摘录",
+     "side": "中性 / 观望",
+     "quote": "雖然病病哋，但星期六仍然返公司做少少嘢，有同事話，近日經常被親友問，現在究竟應該買樓抑或賣樓，我話樓市唔係非黑即白，唔係買就係賣，冇樓可以按兵不動，睇定啲，才決定是否買樓，有樓亦唔需要急於賣，畢竟樓市現在回氣，抖夠氣就會再上。 各種所謂投…"
+    }
+   ],
+   "expertFactCheck": "【自动分析 · 已读正文】话题：楼价走势；情绪命中词：无明显情绪词。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
+  },
+  {
+   "id": "AUTO-c198d5fab5",
+   "origin": "auto",
+   "source": "PropertyHK",
+   "depth": "已读正文",
+   "channel": "宅谷地产论坛（多为专栏文章） · 0 回复 · 发帖 2026-11-11 · 已读正文",
+   "date": "2026-11-11",
+   "stance": "bear",
+   "stanceBadge": "偏淡 / 看跌（-0.79）",
+   "title": "茶餐廳手記（#1142）要繁榮，香港人一定要放棄部份物業",
+   "url": "https://www.property.hk/forum_content.php?id=151762",
+   "topicTags": [
+    "利率与按揭",
+    "楼价走势",
+    "上车与首置",
+    "内地买家与人才",
+    "经济与就业",
+    "政策与施政"
+   ],
+   "comments": [
+    {
+     "author": "正文摘录",
+     "side": "偏淡 / 看跌",
+     "quote": "今日早上去到茶餐廳，有客人話近日有不少外地，包括內地以及新馬老友，趁樓價下跌，在香港買了樓，並且表示，在香港有樓，以後就要多啲嚟香港，子女甚至要嚟香港讀書，多了人來港居住，對香港經濟環境一定有幫助，如此來看，樓價下跌並非壞事。 老闆話，香…"
+    }
+   ],
+   "expertFactCheck": "【自动分析 · 已读正文】话题：利率与按揭、楼价走势、上车与首置；情绪命中词：樓價下跌、蝕錢。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
+  },
+  {
+   "id": "AUTO-eca533b4a0",
+   "origin": "auto",
+   "source": "PropertyHK",
+   "depth": "已读正文",
+   "channel": "宅谷地产论坛（多为专栏文章） · 8 回复 · 发帖 2026-11-16 · 已读正文",
+   "date": "2026-11-16",
+   "stance": "bull",
+   "stanceBadge": "偏好 / 看涨（+1.00）",
+   "title": "經濟形勢良好 樓市K型發展",
+   "url": "https://www.property.hk/forum_content.php?id=151886",
+   "topicTags": [
+    "利率与按揭",
+    "楼价走势",
+    "新盘与供应",
+    "租金与收租",
+    "上车与首置",
+    "内地买家与人才",
+    "经济与就业",
+    "楼宇质量"
+   ],
+   "comments": [
+    {
+     "author": "正文摘录",
+     "side": "偏好 / 看涨",
+     "quote": "香港經濟形勢良好，預測全年GDP錄得4.8%增長，股樓市場前景樂觀。雖然樓市整體向好，然而不同板塊也有不同的發展。人們對於樓市走勢的理解，都在V型反彈、L型打底、U型回升等字眼上，近期多了一個新名詞，叫「K型」發展。何謂K型發展？顧名思義…"
+    }
+   ],
+   "expertFactCheck": "【自动分析 · 已读正文】话题：利率与按揭、楼价走势、新盘与供应；情绪命中词：止跌回升、供平過租、創新高、售罄、入市。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
+  },
+  {
+   "id": "AUTO-ba5ee28d35",
+   "origin": "auto",
+   "source": "PropertyHK",
+   "depth": "已读正文",
+   "channel": "宅谷地产论坛（多为专栏文章） · 1 回复 · 发帖 2026-11-14 · 已读正文",
+   "date": "2026-11-14",
+   "stance": "neutral",
+   "stanceBadge": "中性 / 观望（+0.00）",
+   "title": "茶餐廳手記（#1144）十年後樓價會不會升三成",
+   "url": "https://www.property.hk/forum_content.php?id=151858",
+   "topicTags": [
+    "楼价走势"
+   ],
+   "comments": [
+    {
+     "author": "正文摘录",
+     "side": "中性 / 观望",
+     "quote": "今日早上去到茶餐廳，有客人話打算買樓，但身邊的人雖然大多數已經有樓，但仍然睇唔好樓市，叫佢睇定啲，而且連地產界都睇唔好樓市，只是話樓市明年保持平穩，而事實上保持平穩只是地產界的願望，唔通話樓市下跌，所以，暫時唔應該買樓，等樓市再跌多少少才…"
+    }
+   ],
+   "expertFactCheck": "【自动分析 · 已读正文】话题：楼价走势；情绪命中词：樓市下跌(否定)、再升、會升(否定)、再跌。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
+  },
+  {
+   "id": "AUTO-4ffcfaac39",
+   "origin": "auto",
+   "source": "PropertyHK",
+   "depth": "已读正文",
+   "channel": "宅谷地产论坛（多为专栏文章） · 0 回复 · 发帖 2026-11-16 · 已读正文",
+   "date": "2026-11-16",
+   "stance": "bull",
+   "stanceBadge": "偏好 / 看涨（+0.33）",
+   "title": "新CEO賣蝕錢物業一定要簽對賭合約",
+   "url": "https://www.property.hk/forum_content.php?id=151890",
+   "topicTags": [
+    "楼价走势"
+   ],
+   "comments": [
+    {
+     "author": "正文摘录",
+     "side": "偏好 / 看涨",
+     "quote": "有老友話自己公司的物業投資部門，揸fit的CEO做得唔好，所買入的物業有不少要蝕錢，他打算炒了那個CEO，請一個新的揸fit人，新人沒有壓力，應該可以做得好啲。 我話千祈唔好，請一個新的揸fit人，當他進入公司之後，就會盡快賣走那些蝕本物…"
+    }
+   ],
+   "expertFactCheck": "【自动分析 · 已读正文】话题：楼价走势；情绪命中词：樓價回升、升值、蝕錢。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
+  },
+  {
+   "id": "AUTO-1f3965f39c",
+   "origin": "auto",
+   "source": "PropertyHK",
+   "depth": "已读正文",
+   "channel": "宅谷地产论坛（多为专栏文章） · 2 回复 · 发帖 2026-11-21 · 已读正文",
+   "date": "2026-11-21",
+   "stance": "neutral",
+   "stanceBadge": "中性 / 观望（+0.00）",
+   "title": "澳門樓價下跌四成",
+   "url": "https://www.property.hk/forum_content.php?id=152040",
+   "topicTags": [
+    "楼价走势",
+    "内地买家与人才",
+    "经济与就业",
+    "政策与施政"
+   ],
+   "comments": [
+    {
+     "author": "正文摘录",
+     "side": "偏好 / 看涨",
+     "quote": "澳門政府最近又宣布向永久居民派錢1萬元。這種每年派錢的行動已持續了20年。這種優厚的福利，對香港市民而言，可望而不可及。 澳門除了賭業及旅遊業之外，其他行業對經濟增長而言，簡直少得可憐。自99年賭權開放後，賭業極速發展，令澳門的人均經濟增…"
+    }
+   ],
+   "expertFactCheck": "【自动分析 · 已读正文】话题：楼价走势、内地买家与人才、经济与就业；情绪命中词：入市、樓價下跌。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
+  },
+  {
+   "id": "AUTO-cb54ade622",
+   "origin": "auto",
+   "source": "PropertyHK",
+   "depth": "已读正文",
+   "channel": "宅谷地产论坛（多为专栏文章） · 1 回复 · 发帖 2026-11-15 · 已读正文",
+   "date": "2026-11-15",
+   "stance": "bull",
+   "stanceBadge": "偏好 / 看涨（+0.33）",
+   "title": "做實業賺到錢都是買物業",
+   "url": "https://www.property.hk/forum_content.php?id=151874",
+   "topicTags": [
+    "楼价走势",
+    "租金与收租",
+    "经济与就业"
+   ],
+   "comments": [
+    {
+     "author": "正文摘录",
+     "side": "偏好 / 看涨",
+     "quote": "今晚與一班朋友食飯，有做基金的朋友話，見過不少做實業的廠家，賺到錢之後都用嚟買物業，借好少錢甚至唔借錢，所以，即使樓價下跌對他們的影響不大，甚至會趁低吸納，好似建滔近日用27億買入觀塘一幢商廈，李錦記亦買了 唔少，最著名應該是中環無限極廣…"
+    }
+   ],
+   "expertFactCheck": "【自动分析 · 已读正文】话题：楼价走势、租金与收租、经济与就业；情绪命中词：趁低吸納、升值、樓價下跌。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
+  },
+  {
+   "id": "AUTO-f2c5c24271",
+   "origin": "auto",
+   "source": "PropertyHK",
+   "depth": "已读正文",
+   "channel": "宅谷地产论坛（多为专栏文章） · 0 回复 · 发帖 2026-12-07 · 已读正文",
+   "date": "2026-12-07",
+   "stance": "neutral",
+   "stanceBadge": "中性 / 观望（+0.00）",
+   "title": "千祈唔好俾物業變成銀主盤",
+   "url": "https://www.property.hk/forum_content.php?id=152474",
+   "topicTags": [
+    "利率与按揭",
+    "楼价走势",
+    "负资产与银主"
+   ],
+   "comments": [
+    {
+     "author": "正文摘录",
+     "side": "中性 / 观望",
+     "quote": "有人曾經問我，銀主盤幾時是最多，如果我沒有記錯，應該是2003年，銀行大約沒收了10萬個單位，最後變成銀主盤割價出售，其實唔止10萬個咁少，不過銀行見做唔切，都費事收，當時即使物業變成銀主盤，都未必會被銀行出售，理由都係個句，根本做唔切，…"
+    }
+   ],
+   "expertFactCheck": "【自动分析 · 已读正文】话题：利率与按揭、楼价走势、负资产与银主；情绪命中词：樓價升、蝕錢(否定)、銀主盤、蝕錢。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
+  },
+  {
+   "id": "AUTO-86b8645527",
+   "origin": "auto",
+   "source": "PropertyHK",
+   "depth": "已读正文",
+   "channel": "宅谷地产论坛（多为专栏文章） · 0 回复 · 发帖 2026-11-20 · 已读正文",
+   "date": "2026-11-20",
+   "stance": "neutral",
+   "stanceBadge": "中性 / 观望（+0.00）",
+   "title": "點解物業投資者現在賣的物業咁差",
+   "url": "https://www.property.hk/forum_content.php?id=152010",
+   "topicTags": [
+    "楼价走势",
+    "租金与收租"
+   ],
+   "comments": [
+    {
+     "author": "正文摘录",
+     "side": "中性 / 观望",
+     "quote": "有老友話物業代理是否唔做生意，他趁樓市價殘，向物業代理表示打算買一些物業投資，並且話唔會鋤價，甚至可以俾高市價些少，老友以為一定有很多靚盤，誰不知物業代理攞嚟的樓盤，不但質素不佳，而且都唔平，老友唔明白，又話物業投資者被銀行call lo…"
+    }
+   ],
+   "expertFactCheck": "【自动分析 · 已读正文】话题：楼价走势、租金与收租；情绪命中词：无明显情绪词。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
+  },
+  {
+   "id": "AUTO-eab594f7cc",
+   "origin": "auto",
+   "source": "PropertyHK",
+   "depth": "已读正文",
+   "channel": "宅谷地产论坛（多为专栏文章） · 0 回复 · 发帖 2026-11-22 · 已读正文",
+   "date": "2026-11-22",
+   "stance": "bear",
+   "stanceBadge": "偏淡 / 看跌（-0.33）",
+   "title": "茶餐廳手記（#1147）點解美債息居高不下",
+   "url": "https://www.property.hk/forum_content.php?id=152060",
+   "topicTags": [
+    "利率与按揭",
+    "经济与就业",
+    "政策与施政"
+   ],
+   "comments": [
+    {
+     "author": "正文摘录",
+     "side": "偏淡 / 看跌",
+     "quote": "今日早上去到茶餐廳，有客人話，道指連續大跌幾日，已經跌破50000點，是否與有美聯儲局委員話，明年會連續加息幾次，理論上美聯儲局主席沃什是特朗普推薦，特朗普話美息太高，1%就合理，與此同時，兩間大行對加息有不同取態，高盛話加，大摩話唔加，…"
+    }
+   ],
+   "expertFactCheck": "【自动分析 · 已读正文】话题：利率与按揭、经济与就业、政策与施政；情绪命中词：減息、跌破、加息。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
+  },
+  {
+   "id": "AUTO-accf5e91c7",
+   "origin": "auto",
+   "source": "PropertyHK",
+   "depth": "已读正文",
+   "channel": "宅谷地产论坛（多为专栏文章） · 9 回复 · 发帖 2026-11-30 · 已读正文",
+   "date": "2026-11-30",
+   "stance": "bear",
+   "stanceBadge": "偏淡 / 看跌（-0.60）",
+   "title": "住宅租金持續上升 為何核心甲廈也大漲？",
+   "url": "https://www.property.hk/forum_content.php?id=152274",
+   "topicTags": [
+    "利率与按揭",
+    "楼价走势",
+    "新盘与供应",
+    "租金与收租",
+    "上车与首置",
+    "内地买家与人才",
+    "经济与就业",
+    "楼宇质量"
+   ],
+   "comments": [
+    {
+     "author": "正文摘录",
+     "side": "偏淡 / 看跌",
+     "quote": "本港經濟勢頭良好，擁有國際金融中心地位和世界安全城市，不僅成為全球最大的資產管理中心，更不斷吸引國際知名企業進駐。今年10月份香港私人住宅售價指數按月下跌約0.59%，而租金卻持續上升，住宅租金按月錄得上升約0.47%。為什麼香港樓市出現…"
+    }
+   ],
+   "expertFactCheck": "【自动分析 · 已读正文】话题：利率与按揭、楼价走势、新盘与供应；情绪命中词：入市、下調、減價、觀望、高息。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
+  },
+  {
+   "id": "AUTO-8f6e12ba5e",
+   "origin": "auto",
+   "source": "PropertyHK",
+   "depth": "已读正文",
+   "channel": "宅谷地产论坛（多为专栏文章） · 0 回复 · 发帖 2026-12-05 · 已读正文",
+   "date": "2026-12-05",
+   "stance": "bear",
+   "stanceBadge": "偏淡 / 看跌（-0.33）",
+   "title": "茶餐廳手記（#1151）巴菲特留給物業投資者的至理名言",
+   "url": "https://www.property.hk/forum_content.php?id=152402",
+   "topicTags": [
+    "利率与按揭",
+    "租金与收租",
+    "经济与就业"
+   ],
+   "comments": [
+    {
+     "author": "正文摘录",
+     "side": "偏淡 / 看跌",
+     "quote": "今日早上去到茶餐廳，大家都講緊巴菲特過身的事，有客人話唔明白，巴菲特每日飲五罐可樂，都可以活到96歲，有不少營養師話，如果要長壽，首先唔好飲汽水，巴菲特是否打了他們的臉。 老闆話，咁又唔係，巴菲特可能想表達，年紀大了，最好唔好改變生活習慣…"
+    }
+   ],
+   "expertFactCheck": "【自动分析 · 已读正文】话题：利率与按揭、租金与收租、经济与就业；情绪命中词：正現金流、租金下跌、蝕錢。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
+  },
+  {
+   "id": "AUTO-006e3eca28",
+   "origin": "auto",
+   "source": "PropertyHK",
+   "depth": "已读正文",
+   "channel": "宅谷地产论坛（多为专栏文章） · 11 回复 · 发帖 2026-12-07 · 已读正文",
+   "date": "2026-12-07",
+   "stance": "neutral",
+   "stanceBadge": "中性 / 观望（+0.14）",
+   "title": "從巴菲特哲學看香港地產新格局",
+   "url": "https://www.property.hk/forum_content.php?id=152476",
+   "topicTags": [
+    "利率与按揭",
+    "楼价走势",
+    "新盘与供应",
+    "租金与收租",
+    "负资产与银主",
+    "内地买家与人才",
+    "政策与施政"
+   ],
+   "comments": [
+    {
+     "author": "正文摘录",
+     "side": "中性 / 观望",
+     "quote": "步入AI新紀元，一代股神巴菲特完成了他輝煌的人生謝幕。時代巨輪向前，人物雖成歷史，但他留下的投資哲學卻歷久彌新。對我們而言，與其追逐他曾經買過什麼股票，不如領悟他的處世與投資之道：堅守能力圈、分清價值創造與資本消耗、在狂熱中保持從容，把終…"
+    }
+   ],
+   "expertFactCheck": "【自动分析 · 已读正文】话题：利率与按揭、楼价走势、新盘与供应；情绪命中词：趁低吸納、正現金流、升值、低息、銀主盤。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
+  },
+  {
+   "id": "AUTO-4763fa59f3",
+   "origin": "auto",
+   "source": "PropertyHK",
+   "depth": "已读正文",
+   "channel": "宅谷地产论坛（多为专栏文章） · 5 回复 · 发帖 2026-12-05 · 已读正文",
+   "date": "2026-12-05",
+   "stance": "bear",
+   "stanceBadge": "偏淡 / 看跌（-0.60）",
+   "title": "一手大跌樓價下跌壓力大增",
+   "url": "https://www.property.hk/forum_content.php?id=152404",
+   "topicTags": [
+    "利率与按揭",
+    "楼价走势",
+    "新盘与供应",
+    "经济与就业"
+   ],
+   "comments": [
+    {
+     "author": "正文摘录",
+     "side": "偏淡 / 看跌",
+     "quote": "最近股市波動，加上巿場預測美國本月加息機會高，故樓市的交投氣氛也受到影響，其中11月份簽約成交的一手盤，由10月份的1770宗，大幅減少至11月份的1000宗，大幅減少43%，一手成交大幅減少，嚴重削減代理大行的佣金收入。 最近半年十大屋…"
+    }
+   ],
+   "expertFactCheck": "【自动分析 · 已读正文】话题：利率与按揭、楼价走势、新盘与供应；情绪命中词：回穩、樓價下跌、減價、觀望、加息。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
+  },
+  {
+   "id": "AUTO-98b5f5a581",
+   "origin": "auto",
+   "source": "PropertyHK",
+   "depth": "已读正文",
+   "channel": "宅谷地产论坛（多为专栏文章） · 1 回复 · 发帖 2026-12-07 · 已读正文",
+   "date": "2026-12-07",
+   "stance": "bear",
+   "stanceBadge": "偏淡 / 看跌（-0.50）",
+   "title": "風水佬唔敢講十年後樓價",
+   "url": "https://www.property.hk/forum_content.php?id=152444",
+   "topicTags": [
+    "楼价走势",
+    "新盘与供应",
+    "经济与就业"
+   ],
+   "comments": [
+    {
+     "author": "正文摘录",
+     "side": "偏淡 / 看跌",
+     "quote": "今日早上要返大學，有大製作，要做足一日，所以，早上早點落會所杯咖啡，聽到有住客話，發出虛幣加密系統被解破的人發表聲明，他只是聽返嚟，未必是事實，聲明出了之後，比特幣亦從低位回升，其實，根本不用發表聲明，事實一定是事實，只是未發生的事實。 …"
+    }
+   ],
+   "expertFactCheck": "【自动分析 · 已读正文】话题：楼价走势、新盘与供应、经济与就业；情绪命中词：樓價下跌。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
+  },
+  {
+   "id": "AUTO-78fdaff97e",
+   "origin": "auto",
+   "source": "PropertyHK",
+   "depth": "已读正文",
+   "channel": "宅谷地产论坛（多为专栏文章） · 0 回复 · 发帖 2026-12-09 · 已读正文",
+   "date": "2026-12-09",
+   "stance": "bear",
+   "stanceBadge": "偏淡 / 看跌（-0.33）",
+   "title": "茶餐廳手記（#1154）點解新樓熱賣，新建單位反而下跌",
+   "url": "https://www.property.hk/forum_content.php?id=152518",
+   "topicTags": [
+    "楼价走势",
+    "新盘与供应"
+   ],
+   "comments": [
+    {
+     "author": "正文摘录",
+     "side": "偏淡 / 看跌",
+     "quote": "今日早上去到茶餐廳，聽到有客人話，近日的新樓盤銷售非常好，經常聽到一Q清袋，但新建單位反而下跌，今年最多只是一萬個，比預計少40%，而貨尾單位已經由去年初28000個，下跌至今年第三季19000個，如果貨尾跌低過一萬，新建單又大幅減少，未…"
+    }
+   ],
+   "expertFactCheck": "【自动分析 · 已读正文】话题：楼价走势、新盘与供应；情绪命中词：樓價上升、樓價下跌、貨尾。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
+  },
+  {
+   "id": "AUTO-6ab1c35a45",
+   "origin": "auto",
+   "source": "PropertyHK",
+   "depth": "已读正文",
+   "channel": "宅谷地产论坛（多为专栏文章） · 1 回复 · 发帖 2026-11-21 · 已读正文",
+   "date": "2026-11-21",
+   "stance": "neutral",
+   "stanceBadge": "中性 / 观望（+0.00）",
+   "title": "Macau home prices fell 40％",
+   "url": "https://www.property.hk/forum_content.php?id=152042",
+   "topicTags": [
+    "利率与按揭",
+    "楼价走势",
+    "租金与收租",
+    "内地买家与人才",
+    "经济与就业",
+    "政策与施政"
+   ],
+   "comments": [
+    {
+     "author": "正文摘录",
+     "side": "中性 / 观望",
+     "quote": "The Macau government recently announced a further annual cash payment of MOP 10,000 to permanent residents. This practi…"
+    }
+   ],
+   "expertFactCheck": "【自动分析 · 已读正文】话题：利率与按揭、楼价走势、租金与收租；情绪命中词：无明显情绪词。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
+  },
+  {
+   "id": "AUTO-6e393448b5",
+   "origin": "auto",
+   "source": "PropertyHK",
+   "depth": "已读正文",
+   "channel": "宅谷地产论坛（多为专栏文章） · 1 回复 · 发帖 2026-12-05 · 已读正文",
+   "date": "2026-12-05",
+   "stance": "bear",
+   "stanceBadge": "偏淡 / 看跌（-0.50）",
+   "title": "Primary sales fell adding downward pressure on home prices",
+   "url": "https://www.property.hk/forum_content.php?id=152408",
+   "topicTags": [
+    "利率与按揭",
+    "楼价走势",
+    "租金与收租"
+   ],
+   "comments": [
+    {
+     "author": "正文摘录",
+     "side": "偏淡 / 看跌",
+     "quote": "Primary sales fell adding downward pressure on home prices New home sales fell 43% in November, from 1,770 signed trans…"
+    }
+   ],
+   "expertFactCheck": "【自动分析 · 已读正文】话题：利率与按揭、楼价走势、租金与收租；情绪命中词：rate hike。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
+  },
   {
    "id": "LIHKG-4102914",
    "source": "LIHKG",
