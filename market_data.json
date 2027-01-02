@@ -1,7 +1,7 @@
 {
- "updated_at": "2027-01-02 15:45:21 HKT",
+ "updated_at": "2027-01-03 00:51:26 HKT",
  "forecast_model": {
-  "generated": "2027-01-02",
+  "generated": "2027-01-03",
   "factors": {
    "momentum": {
     "label": "价格动量",
@@ -751,7 +751,7 @@
    "note": "实盘库中已减价盘占比 %"
   },
   "_meta": {
-   "updated": "2027-01-02",
+   "updated": "2027-01-03",
    "errors": []
   }
  },
@@ -769,7 +769,7 @@
    "neutral": 3,
    "bull": 1
   },
-  "window": "2026-12-03 – 2027-01-02",
+  "window": "2026-12-04 – 2027-01-03",
   "errors": [
    "Google News · 香港樓市: robots.txt 不允许或无法确认：https://news.google.com/rss/search?hl=zh-HK&gl=HK&ceid=HK:zh-Hant&q=%E9%A6%99%E6%B8%AF+%E6%A8%93%E5%",
    "Google News · 香港樓價: robots.txt 不允许或无法确认：https://news.google.com/rss/search?hl=zh-HK&gl=HK&ceid=HK:zh-Hant&q=%E9%A6%99%E6%B8%AF+%E6%A8%93%E5%",
@@ -783,6 +783,26 @@
   "fetched": 120,
   "rejectedCount": 112,
   "rejectedSample": [
+   {
+    "title": "油麻地戲院重開典禮今日舉行（附圖）",
+    "feed": "政府新闻公报",
+    "reason": "标题未出现楼市核心词"
+   },
+   {
+    "title": "柴灣致命交通意外",
+    "feed": "政府新闻公报",
+    "reason": "标题含无关词「交通意外」"
+   },
+   {
+    "title": "香港海關於機場偵破一宗入境旅客販毒案件（附圖）",
+    "feed": "政府新闻公报",
+    "reason": "标题未出现楼市核心词"
+   },
+   {
+    "title": "文化體育及旅遊局副局長出席油麻地戲院重開典禮致辭（只有中文）",
+    "feed": "政府新闻公报",
+    "reason": "标题含无关词「體育」"
+   },
    {
     "title": "青衣致命交通意外",
     "feed": "政府新闻公报",
@@ -837,26 +857,6 @@
     "title": "灣仔區致命交通意外",
     "feed": "政府新闻公报",
     "reason": "标题含无关词「交通意外」"
-   },
-   {
-    "title": "香港海關擴展自由貿易協定中轉貨物便利計劃",
-    "feed": "政府新闻公报",
-    "reason": "标题未出现楼市核心词"
-   },
-   {
-    "title": "紅色火災危險警告",
-    "feed": "政府新闻公报",
-    "reason": "标题未出现楼市核心词"
-   },
-   {
-    "title": "衞生署繼續跟進早前公布的私家醫院網絡安全事件",
-    "feed": "政府新闻公报",
-    "reason": "标题未出现楼市核心词"
-   },
-   {
-    "title": "「香港警察招募App」網絡安全事件",
-    "feed": "政府新闻公报",
-    "reason": "标题未出现楼市核心词"
    }
   ],
   "method": "收录条件：标题含楼市核心词，或标题含利率/经济词且摘要含楼市词；含无关词（蚊、火警、天气等）剔除。分类与情绪均为关键词规则，只读标题与 RSS 摘要，不读全文。",
@@ -945,7 +945,7 @@
     "label": "新盘与供应",
     "n": 9,
     "share": 47,
-    "index": 1.1,
+    "index": 1.2,
     "bull": 56,
     "bear": 33,
     "neutral": 11
@@ -1022,12 +1022,12 @@
    },
    {
     "week": "2026-W50",
-    "index": -9.9,
+    "index": -10.0,
     "n": 7
    },
    {
     "week": "2026-W51",
-    "index": -9.8,
+    "index": -9.7,
     "n": 5
    },
    {
@@ -1351,9 +1351,9 @@
    "⚠️ 样本少于 30 条，结论只作方向参考；可在 inbox/social 导入更多小红书 / Facebook 群组内容。"
   ],
   "llmSummary": null,
-  "window": "2026-12-03 – 2027-01-02",
+  "window": "2026-12-04 – 2027-01-03",
   "counts": {
-   "宅谷 property.hk · 地产论坛": "19/28/120（30天内/楼市相关/全部）",
+   "宅谷 property.hk · 地产论坛": "19/30/120（30天内/楼市相关/全部）",
    "读取正文": "19/19",
    "手动导入": 0,
    "人工整理样本": 15
@@ -4662,59 +4662,25 @@
    "hibor1m": 3.82405,
    "rvd": 315.9,
    "listings": 1673
+  },
+  {
+   "date": "2027-01-03",
+   "score3m": -0.28,
+   "score1y": -0.2,
+   "news": 0.0,
+   "social": -12.3,
+   "hibor1m": 3.82405,
+   "rvd": 315.9,
+   "listings": 1673
   }
  ],
  "pipeline_status": {
-  "run": "2027-01-02 15:45 HKT",
+  "run": "2027-01-03 00:51 HKT",
   "offline": false,
   "stages": {
-   "listings": {
-    "ok": true,
-    "secs": 423.7,
-    "count": 1673,
-    "fresh": 1221,
-    "okSources": [
-     "Centaline"
-    ],
-    "noDistrict": 47,
-    "page2": [
-     "已点击 .el-pagination >> li.number:text-is('2')（收到接口回应）",
-     "已点击 .el-pagination >> li.number:text-is('2')（收到接口回应）",
-     "已点击 .el-pagination >> li.number:text-is('2')（收到接口回应）",
-     "已点击 .el-pagination >> li.number:text-is('2')（收到接口回应）"
-    ]
-   },
-   "deals": {
-    "ok": true,
-    "secs": 0.0,
-    "scored": 1217,
-    "tiers": {
-     "S": 16,
-     "A": 57,
-     "B": 84
-    },
-    "engineDeals": 28
-   },
-   "newlaunch": {
-    "ok": true,
-    "secs": 54.5,
-    "projects": 15,
-    "srpe": 0,
-    "manual": 0,
-    "pdfCandidates": 0,
-    "srpeStatus": [
-     {
-      "target": "newly_upload_sales_brochure_price_list",
-      "checked": true,
-      "afterContinue": "https://www.srpe.gov.hk/opip/disclaimer_newly_upload_sales_brochure_price_list",
-      "directOpen": "https://www.srpe.gov.hk/opip/index",
-      "ok": true
-     }
-    ]
-   },
    "indicators": {
     "ok": true,
-    "secs": 3.6,
+    "secs": 2.8,
     "keys": [
      "hibor1m",
      "hiborON",
@@ -4730,7 +4696,7 @@
    },
    "news": {
     "ok": true,
-    "secs": 4.0,
+    "secs": 5.1,
     "fetched": 120,
     "kept": 5,
     "rejected": 112,
@@ -4739,7 +4705,7 @@
    },
    "social": {
     "ok": true,
-    "secs": 58.0,
+    "secs": 55.6,
     "items": 19,
     "index": -12.3,
     "detailRead": "19/19",
@@ -72244,7 +72210,7 @@
  "forecast_horizons": [
   {
    "key": "3m",
-   "horizon": "未来 3 个月（基准 2027-01-02）",
+   "horizon": "未来 3 个月（基准 2027-01-03）",
    "theme": "模型判断：下行压力（综合分 -0.28）",
    "cclBase": "309.1（-2.1%） 至 315.6（-0.1%）",
    "cclBull": "318.8（+0.9%）",
@@ -72295,7 +72261,7 @@
   },
   {
    "key": "6m",
-   "horizon": "未来半年（基准 2027-01-02）",
+   "horizon": "未来半年（基准 2027-01-03）",
    "theme": "模型判断：下行压力（综合分 -0.26）",
    "cclBase": "304.4（-3.6%） 至 316.0（+0.0%）",
    "cclBull": "321.8（+1.9%）",
@@ -72346,7 +72312,7 @@
   },
   {
    "key": "1y",
-   "horizon": "未来 1 年（基准 2027-01-02）",
+   "horizon": "未来 1 年（基准 2027-01-03）",
    "theme": "模型判断：偏弱整固（综合分 -0.20）",
    "cclBase": "300.7（-4.8%） 至 318.4（+0.8%）",
    "cclBull": "327.3（+3.6%）",
@@ -72819,30 +72785,6 @@
    "expertFactCheck": "【自动分析 · 已读正文】话题：利率与按揭、租金与收租、经济与就业；情绪命中词：正現金流、租金下跌、蝕錢。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
   },
   {
-   "id": "AUTO-78fdaff97e",
-   "origin": "auto",
-   "source": "PropertyHK",
-   "depth": "已读正文",
-   "channel": "宅谷地产论坛（多为专栏文章） · 0 回复 · 发帖 2026-12-09 · 已读正文",
-   "date": "2026-12-09",
-   "stance": "bear",
-   "stanceBadge": "偏淡 / 看跌（-0.33）",
-   "title": "茶餐廳手記（#1154）點解新樓熱賣，新建單位反而下跌",
-   "url": "https://www.property.hk/forum_content.php?id=152518",
-   "topicTags": [
-    "楼价走势",
-    "新盘与供应"
-   ],
-   "comments": [
-    {
-     "author": "正文摘录",
-     "side": "偏淡 / 看跌",
-     "quote": "今日早上去到茶餐廳，聽到有客人話，近日的新樓盤銷售非常好，經常聽到一Q清袋，但新建單位反而下跌，今年最多只是一萬個，比預計少40%，而貨尾單位已經由去年初28000個，下跌至今年第三季19000個，如果貨尾跌低過一萬，新建單又大幅減少，未…"
-    }
-   ],
-   "expertFactCheck": "【自动分析 · 已读正文】话题：楼价走势、新盘与供应；情绪命中词：樓價上升、樓價下跌、貨尾。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
-  },
-  {
    "id": "AUTO-3016a1649f",
    "origin": "auto",
    "source": "PropertyHK",
@@ -72867,6 +72809,30 @@
     }
    ],
    "expertFactCheck": "【自动分析 · 已读正文】话题：利率与按揭、楼价走势、新盘与供应；情绪命中词：樓價上升、樓價升、回穩、沽清、入市。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
+  },
+  {
+   "id": "AUTO-78fdaff97e",
+   "origin": "auto",
+   "source": "PropertyHK",
+   "depth": "已读正文",
+   "channel": "宅谷地产论坛（多为专栏文章） · 0 回复 · 发帖 2026-12-09 · 已读正文",
+   "date": "2026-12-09",
+   "stance": "bear",
+   "stanceBadge": "偏淡 / 看跌（-0.33）",
+   "title": "茶餐廳手記（#1154）點解新樓熱賣，新建單位反而下跌",
+   "url": "https://www.property.hk/forum_content.php?id=152518",
+   "topicTags": [
+    "楼价走势",
+    "新盘与供应"
+   ],
+   "comments": [
+    {
+     "author": "正文摘录",
+     "side": "偏淡 / 看跌",
+     "quote": "今日早上去到茶餐廳，聽到有客人話，近日的新樓盤銷售非常好，經常聽到一Q清袋，但新建單位反而下跌，今年最多只是一萬個，比預計少40%，而貨尾單位已經由去年初28000個，下跌至今年第三季19000個，如果貨尾跌低過一萬，新建單又大幅減少，未…"
+    }
+   ],
+   "expertFactCheck": "【自动分析 · 已读正文】话题：楼价走势、新盘与供应；情绪命中词：樓價上升、樓價下跌、貨尾。基于正文/回复的关键词规则，不理解反讽，请点开原帖核实语境。"
   },
   {
    "id": "AUTO-4763fa59f3",
